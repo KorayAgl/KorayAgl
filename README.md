@@ -6,4 +6,4 @@ I'm currently studying **Software Development** at HFTM. I'm passionate about le
 
 - 🌱 **Currently learning:** Java and the fundamentals of object-oriented programming
 - 🔍 **Exploring:** Different areas of software development to find my passion
-- 📫 **Reach me on:** [LinkedIn](https://www.linkedin.com/in/koray-aglamaz)
+- 📫 **Reach me on:** [LinkedIn](https://www.linkedin.com/in/koray-aglamaz-2b970427b/)
